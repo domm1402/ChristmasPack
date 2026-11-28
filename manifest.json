@@ -1,0 +1,35 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Christmas Craft",
+    "description": "A 50/50 vanilla Minecraft and Christmas Bedrock resource pack.",
+    "uuid": "8c2b2a9d-8f4c-4e5d-9d21-6d31e8b4a260",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "f35e31f7-b4bb-4f4d-bd90-ae68d88d9c31",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Christmas Craft community"
+    ],
+    "product_type": "resource pack"
+  }
+}

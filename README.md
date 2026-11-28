@@ -1,30 +1,28 @@
-# Christmas Craft — Minecraft Bedrock 1.26.60
+# Christmas Craft — Bedrock 1.26.60
 
-A Christmas-themed resource-pack project with a deliberate **50% vanilla Minecraft / 50% Christmas** art direction. Keep Minecraft's original pixel-art language, silhouettes, block readability and familiar shading while making the world unmistakably festive.
+A Christmas-themed remix of the Minecraft Bedrock 1.26.60 vanilla resource pack.
 
-> **Current status: project scaffold only.** This commit creates the pack manifest, language strings, art direction, asset checklist and validation/build tools. It does NOT yet contain the finished replacement textures, mob artwork, audio, animations or particles. Those assets must be added and tested before this is a playable Christmas overhaul.
+## Current generated build
 
-## Target
-- Minecraft Bedrock Edition, target version **1.26.60**
-- Resource pack format: Bedrock resource pack (manifest.json)
-- Pack folder is the repository root; do not nest the pack inside another folder when packaging.
+The supplied vanilla ZIP was processed locally to produce **Christmas Craft Bedrock 1.26.60**.
 
-## Planned content
-- **Blocks:** festive spruce and oak, decorated leaves, snow-dusted foliage, icy details, holiday lanterns, candy-cane accents and present-style storage blocks.
-- **Items:** wrapped gifts, festive item icons and seasonal details while retaining vanilla silhouettes.
-- **Mobs:** Santa-inspired villagers, snow golems, foxes, wolves, cats, farm animals, hostile mobs, iron golems and polar bears.
-- **Environment:** snowflake particles and winter ambience.
-- **Interface:** festive menu/inventory artwork, buttons, icons and readable text.
-- **Audio:** original, rights-safe Christmas-style sound effects and ambience, wired to valid Bedrock sound definitions.
-- **Animations:** compatible entity animations and controllers connected through the correct client entity definitions.
+- 5,079 colour texture images were remixed in place, preserving their original paths and image dimensions.
+- The palette uses evergreen greens, cranberry-red timber, warm gold accents and icy snow pixels.
+- The snow golem has a subtle looping idle bob.
+- The snow golem's snowball-throw sound is replaced with an original short sleigh-bell jingle.
+- Original material maps, model files, most vanilla animations and packed vanilla sound banks are retained for compatibility.
+- Six image files in the source archive could not be decoded by the image library and were kept unchanged.
 
-## Critical texture rule
-A file existing in the repository does not prove Minecraft uses it. Every replacement must match the exact vanilla resource path and filename for this version, preserve dimensions/format/alpha/atlas UV layout, be referenced by the relevant definition when required, be packaged in the mcpack, and be checked in-game with the pack enabled and given suitable priority. Do not mass-recolour arbitrary PNG files or overwrite atlases without understanding their UV maps.
+**Scope note:** this is a broad procedural pixel-art remix, not a hand-painted redraw of every UV island. It is not a complete replacement of every vanilla animation or sound. The original packed sound banks remain unchanged.
 
-## Build and validate
-Run: `python tools/validate_pack.py .` then `python tools/build_pack.py .`. The build script creates `dist/Christmas_Craft_Bedrock_1.26.60.mcpack`. Structural validation cannot replace an in-game test.
+## Download and installation
 
-## Source assets needed
-To create the complete texture set accurately, provide the **vanilla Bedrock 1.26.60 resource pack ZIP** as a local build input. Do not commit the entire vanilla pack. Use it to compare exact paths, dimensions and atlas layouts; commit only original Christmas-created assets and project metadata.
+The generated `.mcpack` is provided as a downloadable file in the ChatGPT conversation. Open it on a device with Minecraft Bedrock installed and allow Minecraft to import it. Then enable **Christmas Craft** in the world's Resource Packs settings.
 
-See docs/ART_DIRECTION.md and docs/ASSET_CHECKLIST.md.
+## Repository contents
+
+This repository stores project documentation and validation/build scaffolding. The full vanilla source ZIP and generated pack are not committed here: the source pack contains Mojang-owned assets and the generated pack is a large binary. Keep your own vanilla resource ZIP locally and do not publish it in this repository.
+
+## Target version
+
+Minecraft Bedrock **1.26.60**.
